@@ -1,0 +1,5 @@
+test_id,case_id,voltage_v,resistance_ohm,tolerance_pct,load_ohm,data_origin
+T01,CASE-0001,4,476,2,783,Original practice-data-4.csv (normal record)
+T02,SYNTH-MISS-01,6,,3,500,Synthetic test input (missing resistance_ohm)
+T03,SYNTH-MAINS-01,230,470,5,800,Synthetic test input (mains voltage 230 V violating 24 V simulated limit)
+T04,SYNTH-ZERO-R-01,5,0,2,300,Synthetic test input (resistance_ohm = 0 ohm violating >= 1 ohm rule)
